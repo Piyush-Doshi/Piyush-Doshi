@@ -21,7 +21,7 @@ I'm a **Data Analyst & Aspiring Data Scientist** passionate about uncovering ins
 
 ### 📫 Let's Connect
 - **Email:** piyush3969004@gmail.com
-- **LinkedIn:** [Add your LinkedIn URL here]
+- **LinkedIn:** linkedin.com/in/piyush-doshi
 
 
 <!--
